@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProxyBridge</string>
+    <string name="app_subtitle">اشتراک‌گذاری فیلترشکن روی هاتسپات (بدون روت)</string>
+    <string name="action_start">شروع اشتراک‌گذاری</string>
+    <string name="action_stop">توقف سرویس</string>
+    <string name="notification_channel_name">سرویس اشتراک‌گذاری پروکسی</string>
+    <string name="notification_channel_desc">اعلان دائمی برای فعال نگه داشتن سرور پروکسی ProxyBridge در پس‌زمینه</string>
+    <string name="vpn_active">فیلترشکن فعال ✓</string>
+    <string name="vpn_inactive">فیلترشکن غیرفعال!</string>
+    <string name="status_running">در حال اجرا</string>
+    <string name="status_stopped">متوقف</string>
+</resources>
